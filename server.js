@@ -21,8 +21,10 @@ app.post('/send-story', async (req, res) => {
     to: 'leelamanoharreddyvajrala@gmail.com',
     subject: 'New Story Submission',
     html: `<h1>New Story from ${senderName}</h1><p>${story}</p>`
+    html: '<h2>Dedicated to ${receiverName}</h2>'
   });
   res.json({ success: true });
 });
+
 
 app.listen(3001);
